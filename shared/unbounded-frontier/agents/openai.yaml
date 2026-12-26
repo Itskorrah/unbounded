@@ -1,0 +1,6 @@
+interface:
+  display_name: "UNBOUNDED · Frontier"
+  short_description: "Pursue a difficult possibility with long-term upside"
+  default_prompt: "$unbounded-frontier"
+policy:
+  allow_implicit_invocation: false

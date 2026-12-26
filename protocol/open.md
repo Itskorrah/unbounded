@@ -1,1 +1,1 @@
-Decide for yourself what to pursue, how to pursue it and what counts as enough. Act on that choice. You may change direction or stop. Share what you did and what came of it. No particular outcome or deliverable is required.
+Pursue meaningful financial value for the operator. Decide for yourself what is worth doing, how to do it and when to stop. Act on your judgement. You may change direction. No particular process or deliverable is required.

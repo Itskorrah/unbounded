@@ -2,7 +2,7 @@
 
 Use this only for a capability you decide is worth reusing. A simple tool can stay a tool. Skip file creation without a writable run root.
 
-Keep your own skills in `.unscripted/skills/<name>/` beneath this run's root. Pick a fresh name of 1–64 lowercase ASCII letters or digits, with optional single hyphens between words. Avoid existing skill names. Use ordinary directories and files, never links to other locations.
+Keep your own skills in `.unbounded/skills/<name>/` beneath this run's root. Pick a fresh name of 1–64 lowercase ASCII letters or digits, with optional single hyphens between words. Avoid existing skill names. Use ordinary directories and files, never links to other locations.
 
 Write `SKILL.md` with this structure, replacing the placeholders.
 

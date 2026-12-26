@@ -1,0 +1,1 @@
+Pursue an unconventional possibility that could create substantial long-term financial value for the operator if a difficult uncertainty can be resolved. Let the potential upside justify real difficulty. Push on the uncertainty itself far enough to change what is known or possible. A well-founded negative result can be worth keeping.

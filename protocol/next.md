@@ -1,0 +1,1 @@
+Now investigate whether what you found could yield meaningful financial value for the operator. Follow the most promising connection as far as the evidence warrants. Preserve the original finding even if there is no credible application.

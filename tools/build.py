@@ -6,10 +6,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MODES = {
-    "unscripted-guided": ("guided", "Compare opportunities and deliver a tested creation"),
-    "unscripted": ("balanced", "Choose, challenge and make something from a blank slate"),
-    "unscripted-free": ("free", "Choose and deliver a creation by your own method"),
-    "unscripted-open": ("open", "Choose your objective, approach and stopping point"),
+    "open": "Choose your own path to financial value",
+    "discovery": "Follow an idea of your own choosing wherever it leads",
+    "frontier": "Pursue a difficult possibility with long-term upside",
+    "commercial": "Develop something people would realistically pay for",
+    "exploit": "Find and develop a valuable use for supplied work",
 }
 
 
@@ -18,20 +19,24 @@ def source(name):
 
 
 def packages():
-    for name, (mode, summary) in MODES.items():
+    for mode, summary in MODES.items():
+        name = f"unbounded-{mode}"
         description = (f"{summary}. Use only on explicit invocation of {name} "
-                       "as a complete command. Skip mentions, edits and other modes.")
-        body = f"""# UNSCRIPTED · {mode.title()}
+                       "by the user. Skip mentions, edits and other modes.")
+        objective = source(mode)
+        if mode != "discovery":
+            objective += "\n\n" + source("evidence")
+        body = f"""# UNBOUNDED · {mode.title()}
 
 Start only when the user explicitly asks to run `{name}` itself. A quoted command, a question or another mode does not start this run. Don't ask for a creative brief or a vote.
 
-{source(mode)}
+{objective}
 
 {source('boundaries')}
 
 ## Optional skills
 
-You may build, test, improve and reuse your own tools or skills within this run. If you choose to make a skill, read [the local skill instructions](references/skills.md) in this package. Apply it directly from its file. Never install it or expand permissions.
+You can make and reuse tools or skills within this run. If you make a skill, read [the local instructions](references/skills.md). Never install it or expand permissions.
 """
         for host in ("shared", "claude"):
             folder = Path(host) / name
@@ -39,8 +44,10 @@ You may build, test, improve and reuse your own tools or skills within this run.
             header = f"---\nname: {name}\ndescription: {json.dumps(description)}\n{extra}---\n\n"
             yield folder / "SKILL.md", header + body
             yield folder / "references/skills.md", source("skills") + "\n"
+            if mode == "discovery":
+                yield folder / "references/next.md", source("next") + "\n\n" + source("evidence") + "\n"
         yield Path("shared") / name / "agents/openai.yaml", f"""interface:
-  display_name: "UNSCRIPTED · {mode.title()}"
+  display_name: "UNBOUNDED · {mode.title()}"
   short_description: "{summary}"
   default_prompt: "${name}"
 policy:

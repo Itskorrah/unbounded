@@ -1,0 +1,1 @@
+Independently choose and develop something people would realistically pay for. Get as close to an actual return for the operator as authorised. Seek evidence that could change your mind about who would pay, why they would choose this and what the operator would retain after costs. Let that evidence change the work or your decision to pursue it.
