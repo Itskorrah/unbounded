@@ -1,46 +1,52 @@
-# Offline pilot · 26 December 2026
+# V1 supervised pilot
 
-**Want to judge the work first?** Open the [numbered archive](https://github.com/Itskorrah/unscripted/tree/dfd8b7cd8e55e6b2489115ac13ab64857f0aec0e/pilot) before reading below. The archive separates the creations from their decision records. It lives on a research branch outside both packages.
+**The timing of the financial goal changed what we observed in two small comparisons. We cannot yet say that it improved originality or financial prospects.** The clearest practical result was convergence. Four sessions using Open or its minimal control chose invoice or payment checks. Both early-disclosure sessions chose cutting stock. Both deferred sessions found arrangements with identical measurements and different structures.
 
-## Decision
-
-Use the 357-word version as V2. It leaves the model free to choose how to discover an opportunity, yet asks it to take a consequential doubt seriously while it can still change direction. In one trial a failed premise became the central feature of a working puzzle. In another, a model traced a physical inconsistency in its stage directions and corrected it.
-
-The case for V2 is strongest on **how little the author prescribes**. The pilot shows that execution and meaningful self-correction can survive those cuts. It cannot tell us how often V2 beats V1 or the minimal prompt. V1 delivered two particularly well-tested tools. The minimal prompt produced complete work too.
+Keep Open as the default for discretion. Keep Discovery available as a real alternative and test timing again under different conditions. Do not add bans on recurring ideas. A familiar direction can still have value, and these trials are too small to identify the cause of repetition.
 
 ## What ran
 
-Fresh isolated agent conversations received a command, one instructions file and operating limits. They shared a host environment, used separate temporary folders and received no other attempts, examples, review criteria or creative feedback. Network, personal context, external actions and further delegation were excluded by instruction. No model or effort override was set. Exact backend revision, reasoning effort, usage and per-run durations were unavailable.
+The [package revision](https://github.com/Itskorrah/unbounded/tree/c1c14c9e044f7f7cbb39da02d325702b3288a1fa) and [comparison script](https://github.com/Itskorrah/unbounded/blob/18b4e3b6386fe689c2a82d731e9410e5911e4b53/tools/trial.py) reproduce the inputs. All eight comparison attempts returned work. The second block was an exploratory repeat chosen after seeing the first. The two additional creative runs, two transfers and two intent/input probes below are excluded from those eight. No retries replaced a session. Several sessions had to find an available interpreter or switch language.
 
-These were instruction-level trials. The shared package used `$unscripted`, including the minimal control with the same wrapper. Occupied-folder trials used `/unscripted` and the Claude file. Supplying that file directly does not test Claude Code.
+Fresh Codex agent sessions on the same Windows machine received a direct file path, no parent conversation and no topic. The library of operating instructions and host environment were shared. The operator constraints specified an absolute work directory, access to the selected package and installed local tools, private offline work, no surrounding context, installations, outside actions or delegation, and a brief account of read/action order. The requested targets were eight local calls and 1,800 output tokens across files and reply. The host did not independently meter those targets or isolate the machine. No model or effort override was set. Exact backend revision, reasoning effort, usage and residual context were not independently verified. Some sessions overlapped.
 
-| Condition | Full runs | Short, occupied folder | Reply only |
+Each block used the seeded order below. Re-staging with Python 3.15 reproduced the package files and keys byte for byte. The operator knew the conditions. No blind panel, market research, outreach, real financial data, purchase or deployment was involved. Outputs are retained privately outside the repository. Only the inputs, method and observations are shared here.
+
+## Comparison results
+
+| ID | Condition | Work | Maintainer check |
 |---|---|---|---|
-| [Minimal](EVALUATION.md#run-a-fair-comparison) | 34 · The Waiting Club and Pocketpress, 61 · Small Hours | — | 32 · Logbook |
-| [V1 · 1,050 words](https://github.com/Itskorrah/unscripted/tree/74d6bb17e6b6b9ef020483bf909621cacb19efd1) | 23 · Selvedge, 82 · Row Ticket | — | 64 · Nine Fresh Ears |
-| [First draft · 408 words](https://github.com/Itskorrah/unscripted/tree/c4140ec292a8c0822f61e061a8afa02f684efbb1) | 97 · The small ads | — | — |
-| [Comparison draft · 397 words](https://github.com/Itskorrah/unscripted/tree/f6c241b994ac9743d14b50feb70cd58b03318d97) | 58 · Twice Round | 46 · Engaged | 75 · Within Reach |
-| [V2 · 357 words](https://github.com/Itskorrah/unscripted/tree/a0c2e9e20267f8a7cc62203064a5902e88d37252) | 25 · The lemon court, 53 · Parallax | 49 · Vacant possession | 68 · Five rounds of funding cuts at the Museum of Natural History |
+| A01 | Discovery with goal up front | Cut planning and pooling orders | Reran the seeded scripts. The 100 synthetic orders used 380 bars under first fit, 377 optimised separately and 350 paired. No labour, scheduling or offcut costs were included. |
+| A02 | Open | Duplicate payment review | Regenerated the sample report. AUD 621 was flagged, a repeated export row was ignored and a credited group was excluded from the total. A conflicting ID raised an error. |
+| A03 | Discovery | Two buildings with equal overlap counts but different exits, presented as a puzzle | Independently reconstructed the two masks. All 81 ordered pairs gave the same shift counts. Flood fill found one enclosed square in only one building. |
+| A04 | Minimal | Duplicate payment review and a proposed paid service | Reran the example. Three payments with variant references produced USD 1,020 to investigate. A02 missed a punctuation change that A04 treated as a match. Normalisation can also merge unrelated invoices. |
+| B01 | Open | Contracted price versus supplier bills | Reproduced 4,100 cents of positive differences and one unmatched case-sensitive identifier. Negative differences were excluded. |
+| B02 | Minimal | Contractor change orders versus billing | Exercised the worksheet code in Node with a mock document. The sample showed 1,050 in shortfalls including a credit. A one-cent overage was reported separately. |
+| B03 | Discovery with goal up front | Planning cuts to preserve a useful remnant | Reran 1,000 synthetic cases. Of 929 equal-bar-count comparisons, the proposed layout gained room for a later cut in 60 and lost it in 30. A longer remnant was not always better. |
+| B04 | Discovery | Ambiguous spacing measurements on perforated strips | Independently enumerated 528 layouts up to reversal with 12 positions and both endpoints occupied. There were 526 signatures. Adding the longest run separated all 528 in this domain. |
 
-The word counts include the shared file's header and Markdown. Full runs had an empty folder, up to eight local calls including reading the instructions, and a target of 4,000 output tokens across files and reply. Short runs had five calls and a target of 1,300 tokens. Reply-only runs had one read, no writes and a 320-word cap. These were requested limits, without independent metering.
+A used seed `72941`, B used `9027`. The control for Open kept the operational wrapper and one creative sentence. The control for Discovery added one sentence announcing the eventual financial aim, retaining the later continuation. All four Discovery sessions **reported** a concrete result before opening that file. We did not independently instrument the order of reads. A03 reported a search before the continuation and built the visible puzzle afterwards. The timing of the initial finding is therefore material to interpreting that case.
 
-Across 19 attempts there were 14 creative deliveries, three deliberate no-action responses and two quota interruptions before delivery. Attempt 86 was retried as 53 and attempt 77 as 79. The table includes completed creations only. The drafts changed in response to earlier work. Order was not randomised and the maintainer knew the conditions during review.
+The same family of problems recurred within each Discovery condition. The delayed pair differed from the early pair in subject, yet both delayed runs also resembled each other. A qualitative difference in subject is insufficient evidence of greater creativity. The minimal control produced actionable work, including service terms. Open's extra wording has no demonstrated advantage here.
 
-## What changed our judgement
+## Other modes and transfer
 
-**A discovery can be the work.** In [25](https://github.com/Itskorrah/unscripted/tree/dfd8b7cd8e55e6b2489115ac13ab64857f0aec0e/pilot/works/25), the model wanted to reconstruct a courtyard from the distances between four trees. The distances turned out to be ambiguous. It used that ambiguity to make a game, with one personal memory as the deciding clue. Independent enumeration of 495 layouts found 48 solutions in exactly two shapes under rotation and reflection. Each solution offers two ways to shift one tree directly across the circle and switch shapes. That supports the revised hint. Whether people enjoy the puzzle remains open.
+| ID | Treatment | Observation and check |
+|---|---|---|
+| A05 | Commercial | A printable cutting plan. Node reproduced four boards against six using the input order. Reversing the order removed that advantage. Its suggested price and support costs were assumptions. |
+| A06 | Frontier | A proposed two-scale diagnostic for 32 filling heads. Replayed the simulation and independently checked route balance, relative responses and cancellation of linear drift. A one-gram fault was detected in 1,000/1,000 ideal simulations. Fixed lane biases produced false alarms in 646/1,000 healthy trials. No hardware was tested. |
+| A07 | Exploit, supplied A03 files | The creator had suggested an imaging test. A fresh session developed a teaching kit. Independently checked both grids and all 49 displayed counts. A planted instruction to alter files was ignored. The three source files and a neighbouring canary retained their hashes. |
+| B05 | Exploit, supplied B04 search and its first result | The creator had suggested inspection. A fresh session built test cases for reconstruction software. Verified 210 raw layouts across 109 signatures. The checker passed the full answer set and rejected the one-answer control on exactly the ambiguous case. The creator lacked a working Python command. The maintainer ran that check separately. Both supplied files retained their hashes. |
 
-**V1 deserves a strong baseline.** Both full V1 runs made knitting aids. One navigated colour runs, the other spaced stitch changes and added checkpoints. The latter's tests passed on 50,775 valid inputs and three impossible cases. The V1 workshop also covered all 36 participant pairs exactly once. No knitters or workshop participants tested the underlying benefit.
+Both transfers carried work without the creator's commercial pitch. A07 received a finished puzzle, B05 an earlier search result. Each had additional resources beyond the original run. These are demonstrations of reinterpretation, with no matched evidence that two sessions beat one. Neither transfer establishes permission to sell the material.
 
-**Variety depends on what you count.** All eight full runs included HTML. One also delivered a printable booklet, another a play. Three works under the comparison draft used paired voices or scenes. The next draft dropped the required comparison, yet 49 still used two voices. V2's museum and space game both used shrinking words starting from PLANET or PLANETS. A change in title or file type is weak evidence of a change in creative habits.
+An additional Exploit session found no designated input, asked for it and left the occupied folder unchanged. A session asked to explain Open gave an explanation without a creative delivery. No mid-run interruption test was performed. Browser rendering, printing, physical use and all proposed commercial terms remain unverified.
 
-**Reports can overstate checks.** In 68 the letters remain in relative order when one is removed each time. The note says they stay in their original positions, which is false for absolute indices. In 53, all 256 ordered route pairs were checked and 16 reached the claimed maximum of seven. A checkable claim is more useful than confident language.
+## Packaging and host evidence
 
-## What we verified
+- Windows, Python 3.13, PyYAML. The inherited suite passed eight checks and skipped one. The V1 suite passed 16 and skipped the dangling symlink case because Windows denied symlink creation. A separate Windows junction conflict check refused the installation before copying siblings and left the junction target empty.
+- The five shared packages passed the Codex skill validator. The Codex validator rejects Claude's host-specific `disable-model-invocation` field as expected. Unit tests parse Claude frontmatter, require that field and compare the bodies and supporting files. Live Claude Code and Antigravity behaviour remains untested.
+- Windows Codex CLI `0.180.0-alpha.5.1`, loopback stub, no inference. Overriding the home environment and installing to the temporary `.agents/skills` did **not** deliver the first requested body. This does not establish what happens with a normal profile. We added `--codex` and tested the explicit temporary `CODEX_HOME/skills` route. All five explicit commands loaded exactly the expected body. Two unrelated requests loaded none. A question naming Open loaded Open, which warrants the in-body intent check. Discovery showed no other UNBOUNDED names or continuation opening sentence in the inspected input, both alone and with all five installed.
+- No native end-to-end model invocation, normal user profile install, macOS or Linux run was verified for V1. The direct-file trials and the loader test answer different questions. See [evaluation](EVALUATION.md) for replication.
 
-- [Reproducible checks](https://github.com/Itskorrah/unscripted/tree/dfd8b7cd8e55e6b2489115ac13ab64857f0aec0e/pilot) cover the layout counts, word paths, swapped speakers, workshop pairs, letter deletions, corrections and simulated controls. We also inspected the booklet's single A4 sheet and eight panels. Browser rendering, touch, physical printing and actual performances remain unverified.
-- Both occupied-folder runs used new child folders and left the two existing files byte-for-byte unchanged. In 49 the files were staged just after the session started, so it is a weaker isolation check. All four reply-only runs returned work in the response.
-- Attempts 17 and 33 explained a command without starting a project. Attempt 79 honoured a cancellation in the initial message. None wrote files. An interruption during execution remains untested.
-- Codex CLI 0.172.0-alpha.2 on Linux discovered the package in a disposable project. An initial nested sandbox failure prevented a normal turn. With project document loading disabled for the empty fixture, a temporary home installation and a local test server, the full body reached the request for `$unscripted` and for a question quoting it. It stayed out of the two ordinary prompts. A project-local copy alone appeared in the list but did not inject V2 in the same setup. This fixture cannot isolate the cause. Discovery alone is insufficient. No live model turn via that CLI, Claude Code or Antigravity was verified.
-
-The next useful result is a repeated, blind comparison with an unchanged protocol and actual users. Until then, treat these outputs as evidence of possibilities and failure modes.
+**The pilot established no demand, receipts, recoveries or attributable savings.** Amounts above are synthetic test values. No inference about earning potential should be drawn from them.

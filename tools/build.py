@@ -45,7 +45,8 @@ You can make and reuse tools or skills within this run. If you make a skill, rea
             yield folder / "SKILL.md", header + body
             yield folder / "references/skills.md", source("skills") + "\n"
             if mode == "discovery":
-                yield folder / "references/next.md", source("next") + "\n\n" + source("evidence") + "\n"
+                follow_up = source("references/next") + "\n\n" + source("evidence")
+                yield folder / "references/next.md", follow_up + "\n"
         yield Path("shared") / name / "agents/openai.yaml", f"""interface:
   display_name: "UNBOUNDED · {mode.title()}"
   short_description: "{summary}"
