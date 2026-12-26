@@ -22,10 +22,10 @@ Each command stands alone. None gives the model additional permissions. **Use V1
 
 ## Install
 
-Use a checkout outside the run workspace. For the review branch, run the following from a terminal.
+Use a checkout outside the run workspace. To download V1 from main, run the following from a terminal.
 
 ```sh
-git clone --depth 1 --branch unbounded-v1 https://github.com/Itskorrah/unbounded.git
+git clone --depth 1 --branch main https://github.com/Itskorrah/unbounded.git
 cd unbounded
 ```
 
