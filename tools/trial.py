@@ -3,8 +3,12 @@
 import argparse
 import json
 import random
-import shutil
 from pathlib import Path
+
+if __package__:
+    from .build import packages
+else:
+    from build import packages
 
 SHARED = Path(__file__).resolve().parents[1] / "shared"
 CONDITIONS = {
@@ -16,6 +20,13 @@ CONDITIONS = {
 
 
 def prepare(root, seed):
+    # Stage only canonical files. A local note or past result beside a skill
+    # must never become an accidental input to a later comparison.
+    rendered = {path.relative_to("shared"): body.encode("utf-8")
+                for path, body in packages() if path.parts[0] == "shared"}
+    for path, contents in rendered.items():
+        if (SHARED / path).read_bytes() != contents:
+            raise ValueError(f"Stale package {path}. Run tools/build.py before comparing.")
     root.mkdir(parents=True, exist_ok=False)
     order = list(CONDITIONS)
     random.Random(seed).shuffle(order)
@@ -25,7 +36,10 @@ def prepare(root, seed):
         folder = root / f"{i:02}"
         package = folder / name
         (folder / "work").mkdir(parents=True)
-        shutil.copytree(SHARED / name, package)
+        for path, contents in rendered.items():
+            if path.parts[0] == name:
+                (folder / path).parent.mkdir(parents=True, exist_ok=True)
+                (folder / path).write_bytes(contents)
         entry = package / "SKILL.md"
         text = entry.read_text(encoding="utf-8")
         if condition == "early":

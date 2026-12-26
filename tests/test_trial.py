@@ -1,6 +1,7 @@
 """Check the inputs to a comparison without making any model calls."""
 
 import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -58,3 +59,21 @@ class Trial(unittest.TestCase):
         marker.write_bytes(b"retain")
         self.prepare(first, success=False)
         self.assertEqual(marker.read_bytes(), b"retain")
+
+    def test_excludes_stray_files_and_rejects_drift(self):
+        repo = self.base / "source"
+        for name in ("tools", "protocol", "shared"):
+            shutil.copytree(ROOT / name, repo / name)
+        package = repo / "shared/unbounded-discovery"
+        (package / "references/old-result.md").write_bytes(b"prior run")
+        root = self.base / "clean"
+        command = [sys.executable, repo / "tools/trial.py", root, "--seed", "10"]
+        subprocess.run(command, capture_output=True, check=True)
+        self.assertFalse(list(root.rglob("old-result.md")))
+        (package / "SKILL.md").write_bytes(b"local change")
+        second = self.base / "stale"
+        command[2] = second
+        result = subprocess.run(command, capture_output=True, text=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("Stale package", result.stderr)
+        self.assertFalse(second.exists())
