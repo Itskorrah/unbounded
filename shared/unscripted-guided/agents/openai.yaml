@@ -1,6 +1,0 @@
-interface:
-  display_name: "UNSCRIPTED · Guided"
-  short_description: "Compare opportunities and deliver a tested creation"
-  default_prompt: "$unscripted-guided"
-policy:
-  allow_implicit_invocation: false

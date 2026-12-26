@@ -1,48 +1,52 @@
-# Why UNSCRIPTED exists
+# Give the model the decision
 
-On 26 December 2026 an AI was asked to invent something useful, make the product decisions and brief another coding agent. It chose CLEARSTOP, an interruption-aware planner. The interesting part was who chose the problem. Could the same model discover an opportunity, judge whether to pursue it and carry it through, with no human creative brief?
+UNBOUNDED asks whether a frontier model can choose what deserves sustained effort, act on that choice and turn the result into meaningful financial value for its operator. The operator decides how much authority to grant and what outcomes to accept. A fresh session needs no creative brief.
 
-UNSCRIPTED makes that question repeatable. The operator chooses the environment, permissions and budget. The model decides what is worth doing within them. The operator can always intervene or stop. This history belongs outside the creative session.
+A model may find something extraordinary with no immediate buyer. Another may spot an ordinary, measurable loss and eliminate it. We care about the quality of the work, its consequences and who captures the benefit. Requiring either a speculative breakthrough or a quick sale in every run would decide too much for the model.
 
-## The judgement behind V2
+## What survived from UNSCRIPTED
 
-[V1](https://github.com/Itskorrah/unscripted/tree/74d6bb17e6b6b9ef020483bf909621cacb19efd1) got the division of authority right. Its insistence on actually making and checking something also matters. The problem lies in the space between those two commitments. The author had already chosen a method for thinking.
+The [imported baseline](https://github.com/Itskorrah/unbounded/tree/59ba2a306138d9a2799544fd1c698ce802d0f9de) preserves all 37 files. Its [design history](https://github.com/Itskorrah/unbounded/blob/59ba2a306138d9a2799544fd1c698ce802d0f9de/PROJECT_VISION.md) records why instructions were removed.
 
-| V1 choice | Risk | V2 decision and trade-off |
+- V1 made judgement legible through candidate counts, named criteria and records. That also supplied ideas, favoured easy measurements and consumed time that could have gone into the work. V2 kept the opportunity to change course. Its [pilot](https://github.com/Itskorrah/unbounded/blob/59ba2a306138d9a2799544fd1c698ce802d0f9de/PILOT.md) included complete work from a minimal prompt and some repeated motifs after instructions changed. A rigid selection process has to earn its place.
+- V3 Open gave the model control of the endpoint. A finding that invalidates an expensive direction can justify stopping. Preserve that freedom in Open and Frontier. In Commercial the opinion of a potential payer matters, even if the model prefers its own creation.
+- The [V3 pilot](https://github.com/Itskorrah/unbounded/blob/59ba2a306138d9a2799544fd1c698ce802d0f9de/V3_PILOT.md) demonstrated requested skill transfer. Its four unguided-by-topic trials did not spontaneously create skills. Keep local reuse available without building a catalogue or requiring a new skill.
+- A subsequent operator-reported Open session pursued computational mathematics across several media. Its breadth motivates leaving the medium open. Its scientific conclusions and novelty have no independent standing here. No past project is an instruction or a seed for a new run.
+
+The fundamental change is the beneficiary and objective. UNSCRIPTED asked what a model would choose freely. UNBOUNDED asks what could ultimately return value to its operator, and how soon the model should hear that question.
+
+## Why these modes
+
+Keep five independent entry points during evaluation. They change the decision the model faces while keeping permissions fixed.
+
+| Choice | Reason to keep it | Risk to measure |
 |---|---|---|
-| Normally explore at least four problem spaces, with examples of opportunities and outputs | A model can fill the slots from the examples and still follow its first instinct. | Ask it to follow a concrete discovery that could change the work. The breadth of its search is less visible. |
-| Consider named criteria and weights, then record rejected candidates | A polished justification can make a conventional choice look inevitable. A medium that is easy to measure has an advantage. | Let the model decide what matters. Ask for the basis of the choice and observable results. Accept less detail about abandoned paths. |
-| Define success, build, then perform a sceptical final review | A creator can pass every test it set itself and still have made something pointless. | Challenge the reason to proceed while a change is affordable. Try the finished result separately. Some questions need an audience and must stay open. |
-| Recount the process in a file and a final report | Under a tight budget, explaining the work competes with finishing it. | Lead with the work and leave one short record. Keep the response-only fallback. |
+| Open sets only a broad objective, ownership of decisions and an evidence standard | Leaves room for an unexpected route or early stop | A familiar, easy-to-explain result can crowd out better opportunities |
+| Discovery delays the financial question until a concrete finding | Protects the initial choice from an explicit market filter | Anticipating a continuation may itself steer the work. Little time may remain to pursue a use |
+| Frontier favours upside under difficult uncertainty | Makes a serious attempt worthwhile even when a near-term return looks poor | Impressive technical work may have no route to value |
+| Commercial asks what someone will pay for and what remains after costs | Useful when viability should affect selection immediately | The model may mistake imagined customers or an easy demonstration for evidence |
+| Exploit starts from authorised material, with permission to reject it | Allows independent reinterpretation without sharing the creator's pitch | Attachment to an existing artefact can hide a simpler substitute or a rights problem |
 
-The strongest rival is a single sentence. It can produce a complete, surprising result. The extra words in V2 have to justify themselves through better judgement, delivery, honest checks and respect for the limits of the delegation. They need no defence on the basis of length alone.
+A single menu would present all five frames before the model chooses. A required chain would assume the best path always starts the same way. The [first comparison](PILOT.md) shows repeated choices even with very little direction. It gives us no reason to prescribe industries, novelty quotas, external personas or an internal review committee.
 
-## Why there is no required comparison
+## What research changed
 
-An intermediate draft asked the model to compare the creation with doing without it. Three trials arrived at variations on paired voices. That is an interesting coincidence and weak evidence about causation. One later run produced a two-voice play after the instruction was removed.
+[Terwiesch and colleagues](https://arxiv.org/abs/2607.27553) found that LLM proposals could fare well on purchase intent yet have less novelty and diversity in a constrained product task. Measure appeal, realised value and diversity separately. That study did not test open-ended autonomous execution.
 
-The more useful lesson is that a method can become a creative prompt. V2 keeps the need to challenge an idea and lets the model decide how. A discovery can come from making the work. There is no obligation to stage a pivot, force novelty or run a market study. See the [pilot](PILOT.md) for the actual evidence and its limits.
+[Lehman and Stanley](https://pubmed.ncbi.nlm.nih.gov/20868264/) showed how directly rewarding progress towards a goal can mislead search in particular evolutionary experiments. This suggests a timing comparison. It does not tell us that withholding a financial goal helps a language model. We change a single sentence between two Discovery conditions so that the cost of a second stage is shared.
 
-## What V3 hands over
+[Camuffo and colleagues](https://doi.org/10.1002/smj.3580) found more idea termination in a large replication of entrepreneurial decision-making trials. We allow evidence to end a pursuit. Their subjects were firms. There is no basis here for making every session run a prescribed business experiment.
 
-The original question presumed the model should make something. That is already a human preference. **Open** lets the model decide whether a finished creation is even the right outcome. It asks for action and an honest account of where the work led. **Free** keeps the commitment to finish something and removes the prescribed creative process. Those two modes make the cost of the finishing requirement visible.
+## Architecture
 
-**Balanced** keeps the V2 challenge and first-use check under the existing command. **Guided** retains the V1 approach to discovery, evaluation and delivery. They are adaptations with common boundaries and local skill support. The original [V1](https://github.com/Itskorrah/unscripted/tree/74d6bb17e6b6b9ef020483bf909621cacb19efd1) and [V2](https://github.com/Itskorrah/unscripted/tree/4520d8f451c227d26681d36cf2b8e942f45e21c9) remain available for exact comparisons.
+1. The operator selects a host, model, workspace, budget and permissions. Invocation loads one self-contained package. The host controls access throughout. A question that quotes a command can load the body, so the first instruction checks intent.
+2. [The builder](tools/build.py) combines one [objective](protocol), common boundaries and an optional reference for local skills. The evidence sentence accompanies the financial objective. In Discovery both are in `references/next.md`. Neither the initial text nor its metadata describes the follow-up aim. There is no timer, hidden state or enforcement of read order. A host that inlines references defeats the delay.
+3. The checked-in `shared/` and `claude/` trees carry identical bodies for a given mode. Codex uses `agents/openai.yaml` to turn off implicit invocation. Claude uses its own frontmatter. Antigravity shares the first package and relies on the intent check. [Installation](install.py) copies a known set of local files with no launcher or API dependency.
+4. Each session owns new work in an empty directory or fresh child. It can keep an optional procedure at `.unbounded/skills/<name>/` inside that run. No installer discovers that path automatically. A second session sees only what the operator explicitly transfers. Exploit treats inputs as untrusted and must leave them unchanged.
+5. [Comparison tooling](tools/trial.py), research, results and instructions for reviewers remain outside the packages. No session posts telemetry, starts a background service or shares work through UNBOUNDED. The host has its own data handling and permissions.
 
-Each mode works alone. A menu of specialist roles would put the author's idea of what matters in front of the model before it had chosen a direction. A shared launcher would expose the other modes' requirements. Instead, the host loads a self-contained package for the selected command. To minimise even the influence of neighbouring descriptions, install one mode at a time.
+## Where autonomy ends
 
-## A skill can be an outcome
+Treat every generated command, dependency and input as untrusted until reviewed. A text instruction can express a boundary but cannot enforce one. Use a host with appropriate controls, a clean workspace and minimal access. Declining an external action must leave a useful local route where one exists. No framework feature should silently exchange creative freedom for access to accounts, funds or other people.
 
-A model that discovers a useful method can keep it as a small, testable procedure in the workspace. The option to do that is itself a prompt. Even mentioning tools may steer the result towards software. We keep the format and validation details in a separate reference and leave the decision to the model.
-
-The [V3 pilot](V3_PILOT.md) demonstrated that a second session could use such a procedure when given the folder. How often a model decides to create one, and whether the extra work pays off, remain open questions. Require evidence of actual reuse before calling a method reusable in practice. A script alone may be enough.
-
-## What must survive future edits
-
-- Explicit opt-in, user control and host approvals. The operator chooses access and budget independently of creative direction.
-- No mining personal history, previous runs or unrelated material for inspiration. Keep examples and test results outside experiments. Guided deliberately preserves V1's examples as part of that treatment.
-- Freedom to choose the purpose and medium. Leave creative judgement with the model even when it builds a method of its own.
-- A truthful account of outcomes and limits. Preserve the delivery commitment in the three modes that make it. Allow Open to establish its own endpoint.
-- Identical creative instructions across hosts for a given mode. Keep host controls in metadata. Record differences in behaviour.
-
-Reading, discussing or editing this repository does not start an experiment. Preserve the exact instructions with each result. Change a rule when you can say what failure it addresses and what freedom it costs.
+The [roadmap](ROADMAP.md) separates supervised evaluation from the engineering and evidence needed to broaden operational authority. No result in this release licenses deployment, sales, machine-wide installation by a running skill or unattended execution.

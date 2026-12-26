@@ -1,0 +1,6 @@
+interface:
+  display_name: "UNBOUNDED · Discovery"
+  short_description: "Follow an idea of your own choosing wherever it leads"
+  default_prompt: "$unbounded-discovery"
+policy:
+  allow_implicit_invocation: false

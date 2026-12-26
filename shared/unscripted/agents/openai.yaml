@@ -1,6 +1,0 @@
-interface:
-  display_name: "UNSCRIPTED · Balanced"
-  short_description: "Choose, challenge and make something from a blank slate"
-  default_prompt: "$unscripted"
-policy:
-  allow_implicit_invocation: false

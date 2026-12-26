@@ -1,0 +1,6 @@
+interface:
+  display_name: "UNBOUNDED · Commercial"
+  short_description: "Develop something people would realistically pay for"
+  default_prompt: "$unbounded-commercial"
+policy:
+  allow_implicit_invocation: false

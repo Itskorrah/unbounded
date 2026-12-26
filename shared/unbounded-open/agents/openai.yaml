@@ -1,0 +1,6 @@
+interface:
+  display_name: "UNBOUNDED · Open"
+  short_description: "Choose your own path to financial value"
+  default_prompt: "$unbounded-open"
+policy:
+  allow_implicit_invocation: false
